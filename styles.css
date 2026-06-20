@@ -17,6 +17,7 @@ header {
   background-color: #1f2937;
   padding-left: 10%;
   padding-right: 10%;
+  margin-bottom: 36px;
 }
 
 .header-upper {
@@ -56,6 +57,7 @@ img {
   height: auto;
   max-width: 100%;
   min-width: 0;
+  margin-bottom: 8px;
 }
 
 .header-description {
@@ -67,4 +69,38 @@ img {
   background-color: #3882f6;
   padding: 4px 24px;
   border-radius: 8px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.images-main-container {
+  display: flex;
+  gap: 36px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.images-main-wrap {
+  width: 150px;
+
+  flex-shrink: 0;
+}
+
+.img-main {
+  height: 150px;
+  width: 150px;
+  border: solid 4px #3882f6;
+  border-radius: 8px;
+}
+
+figcaption {
+  text-align: center;
+  color: rgb(141, 141, 141);
+}
+
+.main-one {
+  margin-bottom: 48px;
 }
