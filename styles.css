@@ -123,3 +123,35 @@ figcaption {
   font-size: 20px;
   font-weight: bold;
 }
+
+.main-three {
+  padding: 72px 120px 72px 120px;
+}
+
+.cta {
+  background-color: #3882f6;
+  padding: 50px 100px 50px 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 12px;
+}
+
+.cta-header,
+.cta-text,
+.signup-button-bottom {
+  color: white;
+}
+
+.cta-header {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.signup-button-bottom {
+  flex-shrink: 0;
+  padding: 4px 24px;
+  border-radius: 8px;
+  background-color: #3882f6;
+  border: white solid 2px;
+}
